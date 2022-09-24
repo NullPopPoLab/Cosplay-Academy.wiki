@@ -1,3 +1,5 @@
+# CosPlay Party(仮称)
+
 一介のコスフェチであるNullPopPoが[Cosplay-Academy](https://github.com/jalil49/Cosplay-Academy)に興味をもったようです。  
 しかし仕様的にｺﾚｼﾞｬﾅｲようです。  
   
