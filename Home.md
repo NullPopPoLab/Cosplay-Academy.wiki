@@ -78,6 +78,8 @@ Cosplay Party の機能を有効にする
 (未調査)  
 - Koikatsu Outfit Change  
 ストーリーヒロインも切り替え対象に含める
+- Koikatsu Probability Behaviour  
+(廃止予定)  
 - Sunday Date Special  
 コーデ切り替えタイミングに日曜日を追加
 - Update Frequency  
