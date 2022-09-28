@@ -44,7 +44,7 @@ UserData/coordinate/CosplayParty/outer/
 - Force Hair Color on accessories  
 髪パーツの色を強制的に髪型に合わせる  
 - After School Casual  
-(未調査)  
+(廃止予定)  
 - Find New Cards  
 コーデカードの変更分反映  
 - Update Cache  
