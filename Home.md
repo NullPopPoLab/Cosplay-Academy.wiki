@@ -73,7 +73,7 @@ Cosplay Party の機能を有効にする
 - Randomize Underware Only  
 参照箇所なさげ
 - Randomize Underware: ACC_States  
-(封印中) インナー関連
+参照箇所なさげ
 - Enable Outfit Sets  
 (未調査)  
 - Koikatsu Outfit Change  
