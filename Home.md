@@ -41,10 +41,19 @@ UserData/coordinate/CosplayParty/outer/
 
 設定画面のPlugin Settings/Cosplay Partyで設定するやつ
 
+- Destination Hairstyle
+コーデカード側の髪型を有効にし、元の髪パーツと入れ替える  
+(髪型が全てコーデカード側で定義されていることが前提、正式な髪型は変えようがないので混ざるぞ)  
 - Force Hair Color on accessories  
 髪パーツの色を強制的に髪型に合わせる  
+- KEEP ALL ACCESORIES  
+(非推奨; 全アクセを維持した上でコーデカード側のアクセを追加する)
 - After School Casual  
 (廃止予定)  
+- Enable Default in rolls  
+(未調査)
+- Grab Normal uniforms for afterscool  
+(未調査)
 - Find New Cards  
 コーデカードの変更分反映  
 - Update Cache  
@@ -66,15 +75,29 @@ Cosplay Party 用コーデフォルダ指定
 なお、裸カード1つだけ入れたフォルダを指定すると…(想定通り)  
 - Enable Cosplay Party  
 Cosplay Party の機能を有効にする
+- On Coordinate Load Support  
+(未調査)
 - Force underware parts  
 (封印中) インナー関連
 - Randomize Underware  
 (封印中) インナー関連
 - Randomize Underware Only  
 参照箇所なさげ
+- Change generated outfit  
+(未調査)
+- Enable Maker Mode  
+(封印中) エディット中にも有効とする
+- Reset Sets  
+(未調査)
 - Randomize Underware: ACC_States  
 参照箇所なさげ
 - Enable Outfit Sets  
+(未調査)  
+- Assign available sets only  
+(未調査)  
+- Do not Find Matching Sets  
+(未調査)  
+- Outfit Picker Logic  
 (未調査)  
 - Koikatsu Outfit Change  
 ストーリーヒロインも切り替え対象に含める
@@ -82,8 +105,9 @@ Cosplay Party の機能を有効にする
 (廃止予定)  
 - Sunday Date Special  
 コーデ切り替えタイミングに日曜日を追加
+- Teachers dress up  
+先生も切り替え対象に含める
 - Update Frequency  
 コーデ切り替えタイミング選択
-
 
 ## [現況](https://github.com/users/NullPopPoLab/projects/4/views/1)
