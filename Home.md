@@ -71,7 +71,7 @@ Cosplay Party の機能を有効にする
 - Randomize Underware  
 (封印中) インナー関連
 - Randomize Underware Only  
-(封印中) インナー関連
+参照箇所なさげ
 - Randomize Underware: ACC_States  
 (封印中) インナー関連
 - Enable Outfit Sets  
