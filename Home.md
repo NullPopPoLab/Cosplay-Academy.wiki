@@ -41,9 +41,26 @@ UserData/coordinate/CosplayParty/outer/
 
 設定画面のPlugin Settings/Cosplay Partyで設定するやつ
 
-- Destination Hairstyle
-コーデカード側の髪型を有効にし、元の髪パーツと入れ替える  
-(髪型が全てコーデカード側で定義されていることが前提、正式な髪型は変えようがないので混ざるぞ)  
+- Destination Ear Accessories
+コーデカード側の耳アクセサリを有効にし、元のアクセサリと入れ替える  
+- Destination Eye Accessories
+コーデカード側の眼鏡アクセサリを有効にし、元のアクセサリと入れ替える  
+- Destination Hat Accessories
+コーデカード側の帽子アクセサリを有効にし、元のアクセサリと入れ替える  
+他の頭系アクセサリと明確に区別されていることが前提  
+髪型が帽子に載ってるとてっぺんハゲになる課題あり  
+- Destination Head Accessories
+コーデカード側の頭系アクセサリを有効にし、元のアクセサリと入れ替える  
+髪型が全てコーデカード側で定義されていることが前提  
+正式な髪型は変えようがないので混ざったりとか  
+髪型が定義されていないコーデでつるっぱげになったりとかの課題あり  
+- Destination Mouth Accessories
+コーデカード側の口アクセサリを有効にし、元のアクセサリと入れ替える  
+- Destination Nose Accessories
+コーデカード側の鼻アクセサリを有効にし、元のアクセサリと入れ替える  
+- Destination Tail Accessories
+コーデカード側の腰後ろアクセサリを有効にし、元のアクセサリと入れ替える  
+尻尾想定の機能だけど、テールリボンなんかも反応してしまう課題あり  
 - Force Hair Color on accessories  
 髪パーツの色を強制的に髪型に合わせる  
 - KEEP ALL ACCESORIES  
@@ -51,9 +68,9 @@ UserData/coordinate/CosplayParty/outer/
 - After School Casual  
 (廃止予定)  
 - Enable Default in rolls  
-(未調査)
+(廃止予定)  
 - Grab Normal uniforms for afterscool  
-(未調査)
+(廃止予定)  
 - Find New Cards  
 コーデカードの変更分反映  
 - Update Cache  
@@ -76,7 +93,7 @@ Cosplay Party 用コーデフォルダ指定
 - Enable Cosplay Party  
 Cosplay Party の機能を有効にする
 - On Coordinate Load Support  
-(未調査)
+コーデカードのロードに付随する動作を有効にする
 - Force underware parts  
 (封印中) インナー関連
 - Randomize Underware  
@@ -84,19 +101,19 @@ Cosplay Party の機能を有効にする
 - Randomize Underware Only  
 参照箇所なさげ
 - Change generated outfit  
-(未調査)
+(未調査) エディット中の機能らしい
 - Enable Maker Mode  
 (封印中) エディット中にも有効とする
 - Reset Sets  
-(未調査)
+(未調査) エディット中の機能らしい
 - Randomize Underware: ACC_States  
 参照箇所なさげ
 - Enable Outfit Sets  
 (未調査)  
 - Assign available sets only  
-(未調査)  
+参照箇所なさげ
 - Do not Find Matching Sets  
-(未調査)  
+参照箇所なさげ
 - Outfit Picker Logic  
 (未調査)  
 - Koikatsu Outfit Change  
