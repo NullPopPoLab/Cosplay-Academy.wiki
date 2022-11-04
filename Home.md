@@ -47,6 +47,8 @@ UserData/coordinate/CosplayParty/outer/
 コーデカード側の耳アクセサリを有効にし、元のアクセサリと入れ替える  
 - Destination Eye Accessories
 コーデカード側の眼鏡アクセサリを有効にし、元のアクセサリと入れ替える  
+- Destination Forehead Accessories
+コーデカード側の額アクセサリを有効にし、元のアクセサリと入れ替える  
 - Destination Hat Accessories
 コーデカード側の帽子アクセサリを有効にし、元のアクセサリと入れ替える  
 他の頭系アクセサリと明確に区別されていることが前提  
@@ -67,12 +69,6 @@ UserData/coordinate/CosplayParty/outer/
 髪パーツの色を強制的に髪型に合わせる  
 - KEEP ALL ACCESORIES  
 (非推奨; 全アクセを維持した上でコーデカード側のアクセを追加する)
-- After School Casual  
-(廃止予定)  
-- Enable Default in rolls  
-(廃止予定)  
-- Grab Normal uniforms for afterscool  
-(廃止予定)  
 - Find New Cards  
 コーデカードの変更分反映  
 - Update Cache  
@@ -100,28 +96,14 @@ Cosplay Party の機能を有効にする
 (封印中) インナー関連
 - Randomize Underware  
 (封印中) インナー関連
-- Randomize Underware Only  
-参照箇所なさげ
 - Change generated outfit  
 (未調査) エディット中の機能らしい
 - Enable Maker Mode  
 (封印中) エディット中にも有効とする
-- Reset Sets  
-(未調査) エディット中の機能らしい
 - Randomize Underware: ACC_States  
-参照箇所なさげ
-- Enable Outfit Sets  
-(未調査)  
-- Assign available sets only  
-参照箇所なさげ
-- Do not Find Matching Sets  
-参照箇所なさげ
-- Outfit Picker Logic  
-(未調査)  
+(封印中) インナー関連
 - Koikatsu Outfit Change  
 ストーリーヒロインも切り替え対象に含める
-- Koikatsu Probability Behaviour  
-(廃止予定)  
 - Sunday Date Special  
 コーデ切り替えタイミングに日曜日を追加
 - Teachers dress up  
